@@ -37,3 +37,29 @@ const Myfunction = function(){
 console.log(typeof bigNumber);
 
 
+
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// Stack (Primitive), Heap (Non-Primitive) mai used hoti hai 
+
+let myYoutubename = "tanmay@20"
+anothername = "chaiaurcode"
+
+console.log(myYoutubename);
+console.log(anothername);
+
+let userOne = {
+    email: "user@google.com",
+    upi: "user@ybl"
+}
+
+let userTwo = userOne 
+
+userTwo.email = "tanmay@google.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
+
+
+
+
